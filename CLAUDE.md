@@ -25,7 +25,7 @@ Este repositório é o "motor" de publicação. Fluxo:
 
 ## Formato do calendario.csv
 
-`data,hora,tipo,midia,legenda,ativo,perfil`
+`data,hora,tipo,midia,legenda,ativo,perfil,capa`
 
 - **data:** `DD/MM/AAAA`.
 - **hora:** `HH:MM`, horário de Brasília.
@@ -37,7 +37,7 @@ Este repositório é o "motor" de publicação. Fluxo:
 ## Padrões de mídia
 
 - **Feed e carrossel:** JPG de 1080x1350 (4:5), sRGB, menor que 8 MB.
-- **Reels:** MP4 H.264 + AAC, 1080x1920 (9:16), 30 fps, de 3 s a 15 min, menor que 100 MB.
+- **Reels:** sempre com capa (coluna `capa`, JPG 1080x1920 do melhor quadro; o título precisa caber no recorte 3:4 da grade). MP4 H.264 + AAC, 1080x1920 (9:16), 30 fps, de 3 s a 15 min, menor que 100 MB.
 - **Story:** JPG ou MP4 de 1080x1920.
 - **Nomes dos arquivos:** sem espaço nem acento, no padrão `AAAA-MM-DD_tema_01.jpg`.
 - Os posts já publicados ficam registrados em `publicados.json`. Não edite esse arquivo à mão.
